@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday, Molly 🌸</title>
+  <meta name="theme-color" content="#ffb3d6" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="morning">
+  <header class="hero section reveal">
+    <canvas id="sparkles" aria-hidden="true"></canvas>
+    <div class="hero-inner">
+      <h1 class="calligraphy">Happy Birthday <span>Molly Gupta</span> 🎂</h1>
+      <p class="tag">A dreamy little story to start your day ✨</p>
+      <button id="enterMorning" class="btn primary">Begin</button>
+      <button id="bgmToggle" class="btn" style="margin-top:12px; display:none;">
+  ⏸ Pause Music
+</button>
+
+      <div class="hint">🔊 Tap Begin to enable music</div>
+      
+    </div>
+    <div class="balloon b1"></div>
+    <div class="balloon b2"></div>
+    <div class="balloon b3"></div>
+    <div class="balloon b4"></div>
+    <div class="balloon b5"></div>
+  </header>
+
+  <section class="section reveal pastel">
+    <h2>For you, Molly 💖</h2>
+    <p class="lead">Wishing you a day filled with smiles, soft light, and sweet surprises. You make the world gentler just by being in it.</p>
+  </section>
+
+  <section class="section reveal surprise pastel" id="giftSlide">
+    <h2 class="mb8">A tiny gift 🎁</h2> <br>
+    <div class="gift3d" id="gift3d" role="button" aria-label="Open gift">
+      <div class="lid"></div><div class="box"></div><div class="ribbon"></div>
+    </div>
+    <p id="giftMsg" class="hidden note">🎈 Hey Molly 😍, today’s your day 🎂,
+Cake 🍰 and gifts 🎁 are on the way! 🥳
+Blow the candles 🕯️, make a cheer 🎉,
+You’re the star 🌟 we celebrate here! 💃
+
+🍭 Forget the diet 🙈, eat that pie 🥧,
+Birthdays mean no rules apply 😜!
+Dance 💃 like nobody’s keeping score 🤪,
+It’s your party 🎊 — laugh 😂 some more! 🤗
+
+🎁 So here’s my wish 🙌, loud and clear 🔊,
+Happiness 😊 follows you all year 🌈.
+Stay this awesome 💖, fun 😎, and sweet 🍬,
+Life like you 💕 is a birthday treat! 😘🎂🎉</p>
+    <div id="confettiContainer"></div>
+  </section>
+
+  <section class="section reveal pastel" id="collageSlide">
+    <h2>Little moments 🌷</h2>
+    <!-- Album Icon Trigger -->
+<div id="albumIcon" class="album-icon" title="View Album">
+  <!-- SVG album icon visual -->
+  <svg width="40" height="40" viewBox="0 0 48 48" fill="none">
+    <rect x="6" y="12" width="36" height="24" rx="4" fill="#fff0f5" stroke="#b83280" stroke-width="2"/>
+    <rect x="10" y="16" width="14" height="16" rx="2" fill="#ffd9ec" stroke="#b83280" stroke-width="1"/>
+    <circle cx="21" cy="25" r="3" fill="#b83280"/>
+    <rect x="26" y="18" width="12" height="10" rx="2" fill="#fff" stroke="#b83280"/>
+  </svg>
+</div>
+
+<!-- Heart Popup Gallery -->
+<div id="heartPopup" class="heart-popup hidden">
+  <div class="heart-container">
+    <img src="assets/photos/1.png" class="pos1" alt="Memory 1" />
+    <img src="assets/photos/2.jpg" class="pos2" alt="Memory 2" />
+    <img src="assets/photos/3.png" class="pos3" alt="Memory 3" />
+    <img src="assets/photos/4.jpg" class="pos4" alt="Memory 4" />
+    <img src="assets/photos/5.jpg" class="pos5" alt="Memory 5" />
+    <img src="assets/photos/6.jpg" class="pos6" alt="Memory 6" />
+    <img src="assets/photos/7.jpg" class="pos7" alt="Memory 7" />
+    <img src="assets/photos/8.jpg" class="pos8" alt="Memory 8" />
+    <img src="assets/photos/center.png" class="center" alt="Memory center" />
+    
+    <button class="close-popup" id="closeHeartPopup" aria-label="Close album">&times;</button>
+  </div>
+</div>
+
+   
+    <p class="caption">Each picture holds a soft sparkle of you ✨</p>
+  </section>
+
+  <section class="section reveal poem pastel">
+    <h2>A few words for you ✍️</h2>
+    <p id="typeText" class="type">
+      ✨ Molly, you have the rare gift of making people around you feel lighter and happier 😊.
+✨ Your smile has a way of turning an ordinary moment into something special 🌸.
+✨ There’s a warmth in you that makes everyone feel at home 🏡.
+✨ You carry kindness so effortlessly, and that’s what makes you unforgettable 💖.
+    </p>
+  </section>
+
+  <footer class="section reveal end pastel">
+    <h3>Keep smiling everyday, Molly 🌸.You will always be in my prayers 🤍✨ </h3>
+    <p>Scroll back anytime to open the surprises again.</p>
+  </footer>
+
+  <audio id="bgm" loop src="assets/music/Happy-Birthday.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
